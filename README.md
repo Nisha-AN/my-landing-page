@@ -35,3 +35,6 @@ Tailwind only: Prettier + Tailwind plugin
 [Download Mobile Lighthouse screenshot](<Lighthouse docs/mobile-lighthouse.png>)
 
 [Download Desktop Lighthouse screenshot](<Lighthouse docs/desktop-lighthouse.png>)
+
+
+Learnig new -pull request
